@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>03 - Tables & Interactive Forms | Somia</title>
+</head>
+<body>
+
+    <header>
+<h1>Somia's Learning Tracker & Contact </h1>
+<p>Practicing HTMl5 structured tables and interactive forms.</p>
+    </header>
+
+    <hr>
+
+    <main>
+        <!--part 1:Structured Tables-->
+        <section>
+            <h2>1. Frontend Study Schedule</h2>
+            <table border="1" cellpadding="10">
+                <thead>
+                <tr>
+                    <th>Lesson</th>
+                    <th>Topic</th>
+                    <th>Status</th>    
+             </tr>
+            </thead>
+            <tbody>
+                <tr>
+<td>01-basics</td>
+<td>Headings, Lists, and Links</td>
+<td>Completed</td>
+</tr>
+<tr>
+<td>02-basics</td>
+<td>Semantic HTML & Navigation</td>
+<td>Completed</td>
+</tr>
+<tr>
+<td>03-tables-and-forms</td>
+<td>Tables & User Inputs</td>
+<td>In Progress</td>
+</tr>
+
+            </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!--part 2: Interactive Forms-->
+        <section>
+            <h2>2. Send My Message</h2>
+            <form action="#" method="post">
+               
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </p>
+
+
+                <p>
+                    <label for="role">you are a:</label><br>
+                    <select id="role" name="role">
+                        <option value="student">Student</option>
+                        <option value="teacher">Teacher / Mentor</option>
+                        <option value="developer">Developer</option>     
+                    </select>
+                </p>
+                <p>
+                    
+                    preferred contact method:<br>
+                    <input type="radio" id="email-contact" name="contact-method" value="email" checked>
+                    <label for="email-contact">Email</label>
+                    <input type="radio" id="contact-github" name="contact-method" value="github">
+                    <label for="contact-github">GitHub</label>
+                </p>
+
+                <p>
+
+                    <button type="submit">Submit Message</button>
+                    <button type="reset">Clear Form</button>
+                
+            </form>
+        </section>
+    </main>
+
+    <hr>
+    <footer>
+        <p>&copy; 2026 Somia | <a href="https://github.com" target="_blank">GitHub Profile</a></p>
+    </footer>
+
+</body>
+</html>
